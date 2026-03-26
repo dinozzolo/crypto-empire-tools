@@ -15,7 +15,7 @@ export default function Home() {
             Built for degens who want an edge.
           </p>
           <div className="urgency-banner">
-            🟢 LIVE NOW: Smart Money Signals + Polymarket Brain Agent — autonomous AI trading 24/7
+            🟢 LIVE NOW: Smart Money Signals + Prediction Market Brain Agent — powered by Jupiter on Solana 24/7
           </div>
           <div className="hero-buttons">
             <a href={telegramBot} className="cta" target="_blank" rel="noopener">
@@ -135,20 +135,20 @@ export default function Home() {
               </a>
             </div>
 
-            {/* Polymarket Agent — LIVE */}
+            {/* Polymarket on Jupiter Agent — LIVE */}
             <div className="agent-card live" style={{borderColor: 'var(--green)'}}>
               <span className="agent-status live">🟢 LIVE</span>
               <div className="agent-icon">🧠</div>
-              <h3>Polymarket Brain Agent</h3>
+              <h3>Prediction Market Brain Agent</h3>
               <p>
-                Autonomous prediction market trader with a real-time AI brain.
-                Scans 10+ news feeds every 30 seconds, matches breaking news to 200+ live markets,
+                Autonomous prediction market trader powered by Jupiter on Solana.
+                Scans 10+ news feeds every 30 seconds, matches breaking news to 200+ live Polymarket events,
                 calculates probability edges, and trades before the crowd prices it in.
-                Zero AI API costs — pure server-side intelligence.
+                All trades execute on-chain via Jupiter — fast, cheap, fully verifiable.
               </p>
               <div className="agent-stats">
                 <span>🧠 AI Brain</span>
-                <span>30s news cycle</span>
+                <span>⚡ Jupiter + Solana</span>
                 <span>200+ markets</span>
                 <span>Edge detection</span>
               </div>
@@ -165,7 +165,7 @@ export default function Home() {
                   <div className="step-num">2</div>
                   <div className="step-text">
                     <strong>Market matching</strong>
-                    <p>NLP extracts entities + sentiment, matches to Polymarket markets</p>
+                    <p>NLP extracts entities + sentiment, matches to Polymarket events on Jupiter</p>
                   </div>
                 </div>
                 <div className="step">
@@ -178,13 +178,13 @@ export default function Home() {
               </div>
               <div className="agent-stats" style={{marginTop: 12}}>
                 <span>7 strategies</span>
-                <span>Market making</span>
+                <span>Spread protection</span>
                 <span>News catalyst</span>
                 <span>Volume spikes</span>
                 <span>Resolution plays</span>
               </div>
               <p style={{fontSize: '0.8rem', color: 'var(--green)', marginTop: 8}}>
-                ⚡ Brain is LIVE — autonomously trading prediction markets 24/7
+                ⚡ Brain is LIVE — autonomously trading prediction markets on Jupiter 24/7
               </p>
               <a href={telegramBot} className="cta-small" target="_blank" rel="noopener">
                 Get Signals →
